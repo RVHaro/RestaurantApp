@@ -1,0 +1,141 @@
+.smythe-regular {
+  font-family: "Smythe", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body {
+    margin: 0;
+    font-family: Smythe;
+}
+
+header{
+    width: 600;
+    height: 167;
+    angle: 0 deg;
+    opacity: 1;
+    color: #FFFFFF;
+    background-image: url('./img/headerpic.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+h1{
+    width: 169;
+    height: 24;
+    top: 56px;
+    left: 46px;
+    angle: 0 deg;
+    opacity: 1;
+    font-family: Smythe;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 39px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+
+    
+
+}
+
+h2{
+    width: 245;
+    height: 14;
+    top: 96px;
+    left: 46px;
+    angle: 0 deg;
+    opacity: 1;
+    font-family: Smythe;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22.42px;
+    leading-trim: NONE;
+    line-height: 13.8px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+p{
+    font-family: Smythe;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0%;
+color: #8B8B8B;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+}
+
+.menu {
+    border-bottom: 1px solid #D2D2D2;
+}
+#pizza {
+    width: 508;
+    height: 140.00003051757812;
+    top: 234px;
+    left: 46px;
+    angle: 0 deg;
+    opacity: 1;
+
+
+}
+
+#burger {
+    width: 508;
+    height: 140.00003051757812;
+    top: 419px;
+    left: 46px;
+    angle: 0 deg;
+    opacity: 1;
+
+
+}
+
+#beer{
+    width: 508;
+    height: 140.00003051757812;
+    top: 604px;
+    left: 46px;
+    angle: 0 deg;
+    opacity: 1;
+
+
+}
+
+.order{
+    width: 508;
+    height: 319;
+    top: 789px;
+    left: 46px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 3px;
+    border: 2px solid #393333
+}
+
+/* -------Buttons----------- */
+.add{
+    border-radius: 50%;
+}
+.order-btn{
+    width: 508;
+    height: 60;
+    top: 1048px;
+    left: 46px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 3px;
+    background: #16DB99;
+    box-shadow: 0px 1px 2px 0px #0000000D;
+    border: none;
+
+}
